@@ -4,6 +4,20 @@ subtitle: "Academic Year: 2026"
 format: html
 ---
 
+::: {.callout-important collapse=false}
+## 📢  Notas Examen No. 2 
+
+[See here](../figures/RL2026_Examen2.png)
+
+:::
+
+::: {.callout-important collapse=true}
+## 📢  Notas Examen No. 1 
+
+[See here](../figures/RL2026_Examen1.png)
+
+:::
+
 ::: {.callout-important collapse=true}
 ## 📢  Notas Informe No. 1 
 
