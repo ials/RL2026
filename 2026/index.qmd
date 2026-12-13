@@ -5,6 +5,13 @@ format: html
 ---
 
 ::: {.callout-important collapse=false}
+## 📢  Notas Finales 
+
+[See here](../figures/RL2026_NotaFinal.png)
+
+:::
+
+::: {.callout-important collapse=false}
 ## 📢  Notas Examen No. 2 
 
 [See here](../figures/RL2026_Examen2.png)
